@@ -1,0 +1,26 @@
+{
+ "reference_pipeline": "abx_culture-none-w48_24-zero-missing_zero-icu24-hospital_death",
+ "t2": "ffill_mean",
+ "n_stays": 19901,
+ "deaths": 2819,
+ "cv": "5-fold stratified, seed 20261125, log loss",
+ "chosen": {
+  "lgbm": {
+   "learning_rate": 0.03,
+   "num_leaves": 15,
+   "min_child_samples": 100,
+   "n_estimators": 500,
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8,
+   "random_state": 20261125,
+   "verbose": -1
+  },
+  "lr": {
+   "C": 0.1
+  }
+ },
+ "script_sha256": "eb35eba32b8aefc9333eff80f98e75450094873baf00a6d5807f1b7a522f90d7",
+ "date": "2026-11-27T00:12:22.317029",
+ "runtime_s": 79
+}

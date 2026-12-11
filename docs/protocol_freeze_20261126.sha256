@@ -1,0 +1,12 @@
+18462bb88705476980bca5e2a52b2d09fa801a8ba3a8f6dcbb01177017ca49e4 *docs/protocol.md
+065ee4f33a963b801830c145cada70e5daa18415f8c839b47a5fb7e0b86cc2cd *code/pipeline/factors.yaml
+9efecd88be345d90462e4d48e8485836a81aa6d20e1e6bbbe938d08e2b9f80d3 *code/leakage_audit.py
+b36aab23b41f270a4b6478d89348107dbf3bfd71b675c0537fdd2caa9898ba95 *code/pipeline/sepsis_sofa.py
+8576edacc2e0cd5080e03c62ac88195b50f3cc61e8bf23b70ae8212a4b787085 *models/MANIFEST.csv
+2ccd8da4daf17b09c8b2e687b93a7665b20b892ea2fa83af04edc04c7bbfc6b9 *code/stage4/frozen_hyperparameters.json
+d2bcc77ce39a2aa5ac1fb42e002c95866303b5a8503eaa5514e280596772f370  code/stage5/evaluate.py  (Stage 5 evaluation script, hashed 2026-11-27 before any test/external outcome read)
+8ca7f1bfd3059a4679346ed031cde52d15589b21d51ab589afbf430a102df8c6 *models/ts/MANIFEST_TS.csv  (Stage 4 TS module frozen 2026-11-27)
+a7b1b80d74e8b2fe9999d642b1d98c1531dea44cbfc6658e2ed42ebfbec95844 *code/stage4/train_gru.py  (Stage 4 TS module frozen 2026-11-27)
+1ad74a765e61ac8e84774e714f9bbadc028d4949f5b184c648996730bd610445 *code/pipeline/sequences.py  (Stage 4 TS module frozen 2026-11-27)
+123fa48e480f8ef863c8d269164236c13b8ec6cfeed36984099a46d3d11622ea  code/stage5/evaluate_ts.py  (Stage 5 TS evaluation script, hashed 2026-11-27 before any test/external outcome scored)
+98e0c59e9c0c81fcebfc6af0329aaa942f5ed4d0e23846aadb7c6e8537b9c11d  code/stage5/evaluate_ts.py  (amendment A1 2026-11-27: skip not-computable pipelines; after MIMIC test scored, before any external set scored)

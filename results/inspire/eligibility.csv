@@ -1,0 +1,11 @@
+criterion,value,rule,met
+SOFA component: respiration (pao2 + fio2),0.515,>= 0.5 of first ICU stays in 24 h,True
+SOFA component: coagulation (platelet),0.899,>= 0.5 of first ICU stays in 24 h,True
+SOFA component: liver (total_bilirubin),0.872,>= 0.5 of first ICU stays in 24 h,True
+SOFA component: cardiovascular (MAP),0.783,>= 0.5 of first ICU stays in 24 h,True
+SOFA component: cns (gcs_m),0.57,>= 0.5 of first ICU stays in 24 h,True
+SOFA component: renal (creatinine),0.904,>= 0.5 of first ICU stays in 24 h,True
+ICU in/out times present,18983.0,present (minute-level relative time),True
+antibiotic times (J01 rows),11267.0,"patients with J01 in [-48 h, +24 h] of ICU admission",True
+SOFA components available,6.0,>= 4 of 6,True
+hospital death,622.0,in-hospital death time present,True

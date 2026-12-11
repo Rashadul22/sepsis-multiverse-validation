@@ -1,0 +1,5 @@
+pipeline,t2,n_train,n_val,epochs_run,best_epoch,val_logloss
+abx_only-none-w48_24-zero-missing_zero-icu24-hospital_death,ffill_mean,174,26,30,30,0.2561
+abx_only-none-w48_24-zero-missing_zero-icu24-hospital_death,indicators,174,26,30,30,0.1728
+abx_only-none-w48_24-zero-missing_zero-onset24-hospital_death,ffill_mean,175,25,26,21,0.5569
+abx_only-none-w48_24-zero-missing_zero-onset24-hospital_death,indicators,175,25,20,15,0.5605

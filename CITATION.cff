@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Multiverse analysis shows databases outweigh cohort definitions in external validation of sepsis mortality models: code and aggregate results"
+authors:
+  - family-names: Islam
+    given-names: Md Rashadul
+    affiliation: "Department of Computer Science and Engineering, Daffodil International University"
+version: "1.0.0"
+doi: "10.5281/zenodo.25084328"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/Rashadul22/sepsis-multiverse-validation"
+keywords: [sepsis, mortality prediction, external validation, multiverse analysis, calibration, intensive care]

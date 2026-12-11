@@ -1,0 +1,7 @@
+criterion,status,evidence (aggregates from code/external/sicdb_inspect.py and count query, 29 Nov 2026)
+ICU admission/discharge times at hour level,PASS,cases.ICUOffset and TimeOfStay in seconds for 27350/27350 cases; unitlog with unit offsets,
+antibiotic times,PASS,medication table with DrugID and Offset in seconds; e.g. piperacillin/tazobactam 3800 cases; cefuroxime 7864; meropenem 1330,
+>= 4 SOFA components,PASS (5 of 6),respiration (PaO2 lab 689 + FiO2 float 2283; PaO2/FiO2 lab 3135); coagulation (platelets 314); liver (bilirubin 333); cardiovascular (MAP 703 + norepinephrine 1562/dobutamine 1559/epinephrine 1502/vasopressin 1550); renal (creatinine 367 + urine 725). CNS: no GCS recorded (RASS only) -> not available,
+hospital or ICU death,PASS,HospitalDischargeType 'Sterbefall' n=2118; DischargeState 'verstorben' n=926 ('Unknown' n=2149); OffsetOfDeath (1-year) n=5088,
+microbiology/culture,NOT AVAILABLE,no microbiology table -> antibiotic+culture pipelines not computable (as in eICU-CRD/NWICU/Zigong),
+cohort base,INFO,27350 cases; 21566 patients; 2013-2021; 21441 first adult cases; 10717 first adult cases with a stay on a high-level ICU unit (CWIN/INBD/INCV/CWCV),

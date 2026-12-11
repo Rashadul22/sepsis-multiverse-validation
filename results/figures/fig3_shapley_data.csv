@@ -1,0 +1,51 @@
+metric,group,share,lo95,hi95,panel,analysis_set,material
+dnb,database,0.7725886389217955,0.669299491089489,0.8145001985136074,a,,
+dnb,db_x_pipeline,0.06665133012005227,0.054403950845400485,0.10330936912884385,a,,
+dnb,pipeline,0.10799271938802686,0.07257744011709014,0.14376474660056202,a,,
+dnb,residual,0.046692757724862366,0.04238724154131605,0.09452494430208486,a,,
+ici,database,0.26645705936607456,0.19793547921504745,0.5636766507881695,a,,
+ici,db_x_pipeline,0.23418809363422502,0.11891068595262683,0.33363815514733036,a,,
+ici,pipeline,0.10450509308971499,0.04723318651062511,0.20288966241120515,a,,
+ici,residual,0.3917200061030055,0.1806528126392138,0.42415315707537776,a,,
+oe,database,0.31464904921786613,0.025787351089704064,0.6448597774359573,a,,
+oe,db_x_pipeline,0.37884282334662467,0.08314634934075767,0.5525802384570473,a,,
+oe,pipeline,0.050964957942245315,0.0099234703127068,0.1420718724130403,a,,
+oe,residual,0.2544361333386743,0.0986134785174561,0.8174230278468158,a,,
+slope,database,0.004819492687276152,0.00013046337563413227,0.12806451569196386,a,,
+slope,db_x_pipeline,0.017909252978488378,0.007137269372464083,0.13406603971072073,a,,
+slope,pipeline,0.004776733029215857,0.0012416503191294737,0.024359810066025132,a,,
+slope,residual,0.9720114128218948,0.7222550472523277,0.9882838512487506,a,,
+auroc,database,0.401227730220578,0.22706707727993475,0.5390473204555835,a,,
+auroc,db_x_pipeline,0.26787106099739433,0.17704640649724918,0.3745100600635012,a,,
+auroc,pipeline,0.08381634213899969,0.042236951063362754,0.11052873893231525,a,,
+auroc,residual,0.23850819684566393,0.17259679029894115,0.3704508573287359,a,,
+,database,,,,b,"Primary, six databases",True
+,db_x_pipeline,,,,b,"Primary, six databases",False
+,pipeline,,,,b,"Primary, six databases",False
+,database,,,,b,Without INSPIRE,True
+,db_x_pipeline,,,,b,Without INSPIRE,False
+,pipeline,,,,b,Without INSPIRE,False
+,database,,,,b,Without SICdb and INSPIRE,True
+,db_x_pipeline,,,,b,Without SICdb and INSPIRE,False
+,pipeline,,,,b,Without SICdb and INSPIRE,False
+,database,,,,b,"All rows (+ culture, MIMIC-IV)",False
+,db_x_pipeline,,,,b,"All rows (+ culture, MIMIC-IV)",True
+,pipeline,,,,b,"All rows (+ culture, MIMIC-IV)",False
+,database,,,,b,Leave out MIMIC-IV test,True
+,db_x_pipeline,,,,b,Leave out MIMIC-IV test,False
+,pipeline,,,,b,Leave out MIMIC-IV test,False
+,database,,,,b,Leave out eICU-CRD,True
+,db_x_pipeline,,,,b,Leave out eICU-CRD,False
+,pipeline,,,,b,Leave out eICU-CRD,False
+,database,,,,b,Leave out NWICU,True
+,db_x_pipeline,,,,b,Leave out NWICU,False
+,pipeline,,,,b,Leave out NWICU,False
+,database,,,,b,Leave out Zigong,True
+,db_x_pipeline,,,,b,Leave out Zigong,False
+,pipeline,,,,b,Leave out Zigong,False
+,database,,,,b,Leave out SICdb,True
+,db_x_pipeline,,,,b,Leave out SICdb,False
+,pipeline,,,,b,Leave out SICdb,False
+,database,,,,b,Leave out INSPIRE,True
+,db_x_pipeline,,,,b,Leave out INSPIRE,False
+,pipeline,,,,b,Leave out INSPIRE,False

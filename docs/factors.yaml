@@ -1,0 +1,32 @@
+# Pilot multiverse factors (pilot_plan.md section 2). This file is the machine-readable factor specification and
+# will be attached to the pre-registration. Levels are fixed; they are not changed after seeing pilot results.
+version: pilot-1 (2026-11-26)
+factors:
+  F1_infection_evidence:
+    abx_only: ">= 2 antibiotic starts within 24 h; suspicion time = first start"
+    abx_culture: "antibiotic start with culture taken 72 h before to 24 h after (Seymour 2016); suspicion = earlier"
+  F2_prophylaxis_rule:
+    none: "no duration rule"
+    abx_2days: "antibiotic starts on >= 2 different calendar days before t0 (leakage-free variant of >= 72 h rule)"
+  F3_sofa_window:
+    w48_24: "worst SOFA components from suspicion - 48 h to suspicion + 24 h (truncated at t0)"
+    w24_12: "worst SOFA components from suspicion - 24 h to suspicion + 12 h (truncated at t0)"
+  F4_baseline_sofa:
+    zero: "baseline SOFA = 0"
+    prior24: "baseline = worst SOFA in the 24 h before the SOFA window start (0 if no data)"
+  F5_missing_sofa:
+    missing_zero: "missing component scores 0"
+    min4of6: ">= 4 of 6 components observed in the window, else not classified as sepsis"
+  L_landmark:
+    icu24: "t0 = ICU admission + 24 h; sepsis criteria must be met with data available by t0"
+    onset24: "t0 = sepsis onset (suspicion time) + 24 h, if still in ICU"
+  E_endpoint:
+    hospital_death: "death before hospital discharge after t0"
+    icu_death: "death before ICU discharge after t0"
+  T2_missingness:
+    ffill_mean: "summary features, median imputation"
+    indicators: "same + per-variable measured indicator and hours since last measurement"
+fixed:
+  eligibility: "adult, first ICU stay, alive and in ICU at t0"
+  sofa_note: "pilot SOFA = worst component values in the window (not rolling 24-h); vasopressin/phenylephrine ignored; sedation not modelled"
+  feature_window: "[t0 - 24 h, t0] by availability time"

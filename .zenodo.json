@@ -1,0 +1,11 @@
+{
+  "title": "Multiverse analysis shows databases outweigh cohort definitions in external validation of sepsis mortality models: code and aggregate results",
+  "upload_type": "software",
+  "description": "Code and aggregate results of a pre-registered multiverse study (OSF https://osf.io/z3kpm): 256 sepsis cohort pipelines, frozen logistic regression and LightGBM models trained in MIMIC-IV and scored once in six ICU databases. No patient-level data; databases are available from PhysioNet to credentialed users.",
+  "creators": [
+    {"name": "Islam, Md Rashadul", "affiliation": "Daffodil International University"}
+  ],
+  "license": "MIT",
+  "keywords": ["sepsis", "mortality prediction", "external validation", "multiverse analysis", "calibration", "intensive care"],
+  "related_identifiers": [{"identifier": "https://osf.io/z3kpm", "relation": "isSupplementTo", "scheme": "url"}]
+}
